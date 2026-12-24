@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this paper or the program, please cite them as below. Hadamard states for smooth families of metrics, which the proof uses, are due to A. Strohmaier, arXiv:2508.00487."
+title: "Solutions of the semiclassical Einstein equation near the interior of a Schwarzschild black hole"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-semiclassical-black-hole-interior"
+preferred-citation:
+  type: article
+  title: "Solutions of the semiclassical Einstein equation near the interior of a Schwarzschild black hole"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-semiclassical-black-hole-interior"
+references:
+  - type: article
+    title: "An analytic approach to the stress energy tensor in quantum field theory"
+    authors:
+      - family-names: Strohmaier
+        given-names: Alexander
+    year: 2025
+    url: "https://arxiv.org/abs/2508.00487"
+  - type: article
+    title: "Static symmetric solutions of the semi-classical Einstein-Klein-Gordon system"
+    authors:
+      - family-names: Sanders
+        given-names: Ko
+    year: 2020
+    url: "https://arxiv.org/abs/2007.14311"
+  - type: article
+    title: "The Chaplygin gas equation of state for the quantized free scalar field on cosmological spacetimes"
+    authors:
+      - family-names: Zschoche
+        given-names: Jan
+    year: 2014
+    url: "https://arxiv.org/abs/1303.4992"
+  - type: article
+    title: "Universal leading quantum stress near the Schwarzschild singularity"
+    authors:
+      - family-names: Jiang
+        given-names: Shun
+      - family-names: Jiang
+        given-names: Jie
+    year: 2026
+    url: "https://arxiv.org/abs/2607.04386"
